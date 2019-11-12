@@ -1,1 +1,1 @@
-https://github.com/nlight160/groupb-a5/wiki#gameplay
+[Game Play](https://github.com/nlight160/groupb-a5/wiki#gameplay)
