@@ -13,8 +13,22 @@ Player score is calculated by multiplying (remaining player lives) x (time left)
 
 ### Power Ups
 
-![image](https://user-images.githubusercontent.com/57082019/68653765-6de0b700-04fa-11ea-9e15-7d54e1ec6f0f.png) Invincibility
+![image](https://user-images.githubusercontent.com/57082019/68653765-6de0b700-04fa-11ea-9e15-7d54e1ec6f0f.png) 
 ![image](https://user-images.githubusercontent.com/57082019/68653835-949eed80-04fa-11ea-8bed-d7c36d6fbce5.png)
-Bonus Time
 
-There are two power ups in the game. Invincibility, makes the player invulnerable against all vehicles for 10 seconds. Bonus Time, grants the player an additional 10 seconds to the timer.
+There are two power ups in the game. Invincibility (Shield), makes the player invulnerable against all vehicles for 10 seconds. Bonus Time(Clock), grants the player an additional 10 seconds to the timer.
+
+### Levels
+
+There are 3 levels in the game. 3 things change with each level. The color of the background, the arrangement of vehicles, and the speed of the vehicles. The game is designed to become a little more difficult with each level.
+
+## Project Completion
+
+The following requirements have been implemented:
+* Add New Vehicle
+* Add Sound effects
+* Add Multiple Levels
+* Add Bonus Time Power Up
+* Sortable High Score Board
+* Add New Power Up
+* Add Option to play again
