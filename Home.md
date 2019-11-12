@@ -3,9 +3,10 @@
 ![FroggerGroubB](https://user-images.githubusercontent.com/57082019/68652135-d037b880-04f6-11ea-808b-8c9d13dad73c.png)
 
 ## Summary
-
+Multi-Leveled Frogger game with the goal of reaching all scoring positions and finishing the game on level 3. 
 
 ## Gameplay
+Must utilize the directional keys to move the frog. Any contact made with a vehicle will result in  collision and loss of life. Within the amount of time you spend per turn there is a 20 second timer. If the timer expires before you reach a home position you lose a life. 
 
 ### Scoring
 
