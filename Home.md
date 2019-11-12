@@ -30,6 +30,5 @@ The following requirements have been implemented:
 * Add Sound effects
 * Add Multiple Levels
 * Add Bonus Time Power Up
-* Sortable High Score Board
 * Add New Power Up
 * Add Option to play again
