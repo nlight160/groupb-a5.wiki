@@ -13,7 +13,8 @@ Player score is calculated by multiplying (remaining player lives) x (time left)
 
 ### Power Ups
 
-![image](https://user-images.githubusercontent.com/57082019/68653765-6de0b700-04fa-11ea-9e15-7d54e1ec6f0f.png) 
+![image](https://user-images.githubusercontent.com/57082019/68653765-6de0b700-04fa-11ea-9e15-7d54e1ec6f0f.png) Invincibility
 ![image](https://user-images.githubusercontent.com/57082019/68653835-949eed80-04fa-11ea-8bed-d7c36d6fbce5.png)
+Bonus Time
 
-There are two power ups in the game. Bonus Time, grants the player an additional 10 seconds to the timer. Invincibility, makes the player invulnerable against all vehicles for 10 seconds.
+There are two power ups in the game. Invincibility, makes the player invulnerable against all vehicles for 10 seconds. Bonus Time, grants the player an additional 10 seconds to the timer.
